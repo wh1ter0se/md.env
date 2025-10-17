@@ -1,0 +1,108 @@
+\documentclass[english]{IEEEtran}
+
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+
+% Encoding setup
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % pdfTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+\else % XeTeX or LuaTeX
+  \ifxetex
+    \usepackage{mathspec}
+  \else
+    \usepackage{fontspec}
+  \fi
+  \defaultfontfeatures{Ligatures=TeX,Scale=MatchLowercase}
+\fi
+
+% Optional packages
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{%
+  \usepackage{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath}
+}{}
+
+\usepackage[unicode=true]{hyperref}
+\hypersetup{
+  pdftitle={Basic Title},
+  pdfborder={0 0 0},
+  breaklinks=true
+}
+\urlstyle{same}
+
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0
+  \usepackage[shorthands=off,main=english]{babel}
+\else
+  \usepackage{polyglossia}
+  \setmainlanguage{english}
+\fi
+
+\usepackage{graphicx}
+
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+
+% Paragraph spacing
+\IfFileExists{parskip.sty}{\usepackage{parskip}}{%
+  \setlength{\parindent}{0pt}
+  \setlength{\parskip}{6pt plus 2pt minus 1pt}
+}
+
+\setlength{\emergencystretch}{3em}
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+\setcounter{secnumdepth}{5}
+
+% Fix paragraph/subparagraph formatting
+\ifx\paragraph\undefined\else
+  \let\oldparagraph\paragraph
+  \renewcommand{\paragraph}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+  \let\oldsubparagraph\subparagraph
+  \renewcommand{\subparagraph}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+
+\usepackage{booktabs}
+
+\title{Basic Title: Very Important Subtitle}
+
+\author{
+  \IEEEauthorblockN{Miroslav Shubernetskiy}
+  \IEEEauthorblockA{
+    GameChanger \\
+    New York, USA \\
+    \texttt{example@gc.com}
+  }
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+$abstract$
+\end{abstract}
+
+\begin{center}\rule{0.5\linewidth}{0.4pt}\end{center}
+
+\textbf{Super} amazing article \emph{here} about
+\href{https://www.pexels.com/search/cat/}{cats}.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{cat.jpg}
+\caption{\href{http://bit.ly/2pilsGS}{amazing cat}}
+\end{figure}
+
+\end{document}
