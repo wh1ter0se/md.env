@@ -1,8 +1,9 @@
 ---
-title: Basic Title
-subtitle: Very Important Subtitle
+title: Rooter
+subtitle: A Methodology for the Typical Unification of Access Points and Redundancy
 author:
-  - name: Miroslav Shubernetskiy
+  - name: Jeremy Stribling
+  - name: Daniel Aguayo
     affiliation: GameChanger
     location: New York
     email: example@gc.com
